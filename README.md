@@ -124,4 +124,4 @@ The entered values stay in the fields after submitting, and clicking on a field 
 
 ## Summary
 
-During this assignment I installed Node.js, created an Express server, and implemented routing with two endpoints (GET `/` and POST `/calculate-bmi`). I learned how the request-response cycle works, how form data is parsed with `express.urlencoded`, and why validation must be done on the server even if the HTML form has its own checks. I also practiced generating HTML on the server, styling the result depending on the BMI category, and keeping user input safe by escaping it. The main difficulties were running the project in the correct folder and remembering to restart the server after each change in the code.
+In this assignment I did everything as described in the task. I installed Node.js and checked that it works, then created the project and installed Express. I wrote the server code in JavaScript and the styles in CSS, and made the BMI calculator with two routes: GET for the form and POST for the calculation. I tested it with different examples (Underweight, Normal, Overweight, Obese and invalid input) and added screenshots of each step to this report.
