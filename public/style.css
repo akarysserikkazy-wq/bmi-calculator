@@ -1,0 +1,64 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  background: #f0f4f8;
+}
+
+.container {
+  width: 100%;
+  max-width: 400px;
+  margin: 20px;
+  padding: 30px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+h1 { text-align: center; margin-top: 0; color: #2c3e50; }
+
+label { display: block; margin: 15px 0 5px; font-weight: bold; color: #34495e; }
+
+input {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccd6dd;
+  border-radius: 6px;
+}
+
+input:focus { outline: none; border-color: #3498db; }
+
+button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  font-size: 16px;
+  color: #fff;
+  background: #3498db;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover { background: #2980b9; }
+
+.message {
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.bmi-value { font-size: 22px; font-weight: bold; margin: 0 0 5px; }
+
+.underweight { background: #d6eaf8; color: #1b4f72; }
+.normal      { background: #d5f5e3; color: #1e8449; }
+.overweight  { background: #fcf3cf; color: #7d6608; }
+.obese       { background: #fadbd8; color: #922b21; }
+.error       { background: #fadbd8; color: #922b21; }
